@@ -2,7 +2,8 @@
 
 ### 1. 在"build"路径 运行"make -j2" 卡死
 
-编译的过程中需要从网络上下载依赖的包，网络条件太差可能卡死。建议找个网络条件好点的机器搭建bcos，或者从其他渠道下载依赖库包后拷贝到你的编译目标路径下。参见[make -j2 运行卡死 ](https://github.com/bcosorg/bcos/issues/20)
+编译的过程中需要从网络上下载依赖的包，网络条件太差可能卡死。建议在网络条件良好的环境搭建bcos，或者从其他渠道下载依赖库包后拷贝到你的编译目标路径下。参见[make -j2 运行卡死 ](https://github.com/bcosorg/bcos/issues/20)
+
 BCOS平台也发布了依赖包工程：https://github.com/bcosorg/lib
 
 ### 2.编译错误 Since WCDB is an Objective-C++ framework, for those files in your project that includes WCDB, you should rename their extension .m to .mm.
