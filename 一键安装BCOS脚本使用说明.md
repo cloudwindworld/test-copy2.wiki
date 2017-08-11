@@ -27,7 +27,7 @@
     tail -f /bcos-data/node0/log/* | grep Report
 可以看到如下日志：
 
- ![日志](assets/quickstart/log.png).
+ ![日志](assets/quickstart/nod.png).
 
 4. 查看进程，可看到2个节点正在运行：
 
